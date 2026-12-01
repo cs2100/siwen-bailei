@@ -10,7 +10,7 @@ favorite: false
 cover: 你好！2026：暮色下的陪伴.png
 cover_alt: ''
 cover_caption: ''
-disclaimer: ''
+disclaimer: 本文为“思文败类”原创作品
 draft: false
 ---
 
