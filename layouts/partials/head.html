@@ -11,11 +11,18 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ site.Title }}">
 <meta property="og:locale" content="zh_CN">
-{{- with partial "cover.html" (dict "page" .) }}
-{{- $og := .Fill "1200x630 q85" }}
+{{- /* 分享卡片图：首页、以及没有封面的页面，用统一的字标图；有封面的文章用自己的封面 */ -}}
+{{- $cover := "" }}
+{{- if not .IsHome }}{{ $cover = partial "cover.html" (dict "page" .) }}{{ end }}
+{{- if $cover }}
+{{- $og := $cover.Fill "1200x630 q85" }}
 <meta property="og:image" content="{{ $og.Permalink }}">
-<meta name="twitter:card" content="summary_large_image">
+{{- else }}
+<meta property="og:image" content="{{ "img/og-default.jpg" | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 {{- end }}
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1917" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
