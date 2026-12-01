@@ -3,7 +3,7 @@
 <head>
   {{ partial "head.html" . }}
 </head>
-<body class="{{ with .Section }}sec-{{ . }}{{ end }}">
+<body class="{{ with .Section }}sec-{{ . }}{{ end }}" data-site="{{ site.Title }}" data-qr="{{ "js/qrcode.js" | relURL }}">
   {{ partial "header.html" . }}
   <main class="wrap">
     {{ block "main" . }}{{ end }}
@@ -11,6 +11,7 @@
   {{ partial "footer.html" . }}
   {{ $js := resources.Get "js/main.js" | resources.Minify | resources.Fingerprint }}
   <script src="{{ $js.RelPermalink }}" defer></script>
+  {{ $shjs := resources.Get "js/share.js" | resources.Minify | resources.Fingerprint }}<script src="{{ $shjs.RelPermalink }}" defer></script>
   {{ if site.Data.music }}{{ $pl := resources.Get "js/player.js" | resources.Minify | resources.Fingerprint }}<script src="{{ $pl.RelPermalink }}" defer></script>{{ end }}
 </body>
 </html>
