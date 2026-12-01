@@ -4,6 +4,7 @@
   {{ partial "head.html" . }}
 </head>
 <body class="{{ with .Section }}sec-{{ . }}{{ end }}" data-site="{{ site.Title }}" data-qr="{{ "js/qrcode.js" | relURL }}">
+  {{ if .IsHome }}<div hidden><img src="{{ "img/og-square.jpg" | absURL }}" width="600" height="600" alt="" loading="lazy"></div>{{ end }}
   {{ partial "header.html" . }}
   <main class="wrap">
     {{ block "main" . }}{{ end }}
