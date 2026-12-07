@@ -7,7 +7,7 @@ tags:
   - 读书笔记
   - 青春记忆
 favorite: true
-cover: ''
+cover: 月下背书行舟者.png
 cover_alt: ''
 cover_caption: ''
 disclaimer: 本文为“思文败类”原创作品
