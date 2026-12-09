@@ -6,7 +6,7 @@ description: 一个民族的灵魂，就在于它的文化，如果我们的文�
 tags:
   - 读书笔记
   - 青春记忆
-favorite: false
+favorite: true
 cover: 几重幕，几棵松.png
 cover_alt: ''
 cover_caption: ''
