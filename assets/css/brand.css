@@ -8,3 +8,16 @@
 }
 :root[data-theme="dark"] .brand-light{display:none}
 :root[data-theme="dark"] .brand-dark{display:block}
+
+/* 手机：字标和导航排在同一行 */
+@media (max-width:560px){
+  .header-in{flex-wrap:nowrap;gap:.5rem;padding-top:.7rem;padding-bottom:.7rem}
+  .brand-logo{height:34px}
+  .nav{flex-wrap:nowrap;gap:.55rem;font-size:.82rem;margin-left:auto}
+  .nav .lang-toggle,.nav .theme-toggle{padding-left:.1rem;padding-right:.1rem;white-space:nowrap}
+  .theme-toggle svg{width:1rem;height:1rem}
+}
+@media (max-width:380px){
+  .brand-logo{height:30px}
+  .nav{gap:.4rem;font-size:.78rem}
+}
