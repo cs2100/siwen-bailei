@@ -6,7 +6,7 @@ description: “生死中年两不堪，生非容易死非甘”这句我近年�
 tags:
   - 读书笔记
   - 青春记忆
-favorite: false
+favorite: true
 cover: 郁达夫：生死中年两不堪.png
 cover_alt: ''
 cover_caption: ''
