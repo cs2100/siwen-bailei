@@ -43,3 +43,4 @@
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{ $brand := resources.Get "css/brand.css" | resources.Minify | resources.Fingerprint }}<link rel="stylesheet" href="{{ $brand.RelPermalink }}">
 {{ $share := resources.Get "css/share.css" | resources.Minify | resources.Fingerprint }}<link rel="stylesheet" href="{{ $share.RelPermalink }}">
+{{ $lang := resources.Get "css/lang.css" | resources.Minify | resources.Fingerprint }}<link rel="stylesheet" href="{{ $lang.RelPermalink }}">

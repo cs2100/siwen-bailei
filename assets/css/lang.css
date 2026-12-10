@@ -1,0 +1,18 @@
+/* 语言菜单 */
+.lang-wrap{position:relative;display:inline-flex}
+.lang-toggle::after{content:"▾";font-size:.65em;margin-left:.2em;opacity:.6}
+.lang-menu{position:absolute;right:0;top:calc(100% + .45rem);z-index:60;min-width:12.5rem;background:var(--bg,#f6f1e7);color:var(--ink,#1b1917);border:1px solid var(--line,#d9d0c0);border-radius:10px;padding:.4rem;box-shadow:0 8px 28px rgba(0,0,0,.18);font-family:var(--sans);font-size:.88rem}
+.lang-menu[hidden]{display:none}
+.lm-head{font-size:.72rem;letter-spacing:.06em;color:var(--ink-soft,#7a7067);padding:.5rem .6rem .2rem}
+.lm-item{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:.45rem .6rem;border-radius:6px;cursor:pointer;text-decoration:none}
+.lm-item:hover,.lm-item:focus-visible{background:rgba(168,64,44,.12);color:#a8402c}
+.lm-item.on{color:#a8402c;font-weight:600}
+.lm-item.on::after{content:" ✓"}
+.lm-note{font-size:.7rem;color:var(--ink-soft,#7a7067);padding:.4rem .6rem .3rem;border-top:1px solid var(--line,#d9d0c0);margin-top:.3rem}
+
+/* 首次来访的语言提示条 */
+.lang-hint{background:#a8402c;color:#fff7ee;font-family:var(--sans);font-size:.85rem;line-height:1.5;padding:.55rem 1rem;display:flex;gap:.8rem;align-items:center;justify-content:center;flex-wrap:wrap}
+.lang-hint a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.lang-hint button{background:none;border:0;color:#fff7ee;font-size:1.1rem;line-height:1;cursor:pointer;padding:.1rem .3rem;opacity:.8}
+.lang-hint button:hover{opacity:1}
+@media print{.lang-hint,.lang-menu{display:none}}

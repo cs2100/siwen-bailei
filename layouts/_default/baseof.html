@@ -12,6 +12,7 @@
   {{ partial "footer.html" . }}
   {{ $js := resources.Get "js/main.js" | resources.Minify | resources.Fingerprint }}
   <script src="{{ $js.RelPermalink }}" defer></script>
+  {{ $lh := resources.Get "js/langhint.js" | resources.Minify | resources.Fingerprint }}<script src="{{ $lh.RelPermalink }}" defer></script>
   {{ $shjs := resources.Get "js/share.js" | resources.Minify | resources.Fingerprint }}<script src="{{ $shjs.RelPermalink }}" defer></script>
   {{ if site.Data.music }}{{ $pl := resources.Get "js/player.js" | resources.Minify | resources.Fingerprint }}<script src="{{ $pl.RelPermalink }}" defer></script>{{ end }}
 </body>
