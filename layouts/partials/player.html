@@ -1,5 +1,6 @@
 {{ with site.Data.music }}
 {{ $c := resources.Get "css/player.css" | resources.Minify | resources.Fingerprint }}<link rel="stylesheet" href="{{ $c.RelPermalink }}">
+<button class="music-toggle music-fab ignore-opencc" type="button" aria-label="音乐播放器" title="音乐" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.8"/><circle cx="12" cy="12" r="7" stroke-width="1" stroke-dasharray="11 6 4 5 9 9" opacity=".6"/><circle cx="12" cy="12" r="4.6" stroke-width=".9" stroke-dasharray="7 5 10 7" opacity=".5"/><circle cx="12" cy="12" r="3" fill="#a8402c" stroke="none"/><circle cx="14.2" cy="11" r=".7" fill="#fff7ee" stroke="none"/><circle cx="12" cy="12" r=".7" fill="#fff7ee" stroke="none"/></svg></button>
 <div class="player" id="player" hidden>
   <div class="pl-now"><span class="pl-title">—</span><span class="pl-artist"></span></div>
   <div class="pl-ctl">
